@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="PT-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Lista de Tarefas</title>
+</head>
+
+<body>
+
+    <video id="background-video" autoplay muted loop playsinline>
+        <source src="videos/backgound2.mp4" type="video/mp4">
+        Seu navegador não suporta vídeos em HTML5.
+    </video>
+
+
+    <div class="centro">
+        <h1>Lista de Tarefas</h1>
+
+        <input type="text" id="pesquisa" name="" placeholder="Insira a Tarefa Desejada" >
+        <div class="botoes">
+        <button id="criarTarefa">Adicionar</button>
+        <button id="salvarItem">Salvar Lista</button>
+        <button id="removerItem">Remover Item Selecionado</button>
+        <button id="apagarTudo">Remover</button>
+        </div>
+    </div>
+    <ul id="lista"></ul>
+
+</body>
+<script src="js/scripts.js"></script>
+</html>
